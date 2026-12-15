@@ -1,0 +1,5 @@
+{
+  "name": "slack-mass-mention-guard",
+  "version": "0.1.0",
+  "description": "Keep Slack messages with @channel, @here, or @everyone in drafts for review."
+}

@@ -1,0 +1,16 @@
+{
+  "name": "malleable-slack-mass-mention-guard",
+  "owner": {
+    "name": "Malleable"
+  },
+  "metadata": {
+    "description": "A Slack mass-mention guard for Claude Cowork."
+  },
+  "plugins": [
+    {
+      "name": "slack-mass-mention-guard",
+      "source": "./plugins/slack-mass-mention-guard",
+      "description": "Keep Slack messages with @channel, @here, or @everyone in drafts for review."
+    }
+  ]
+}
