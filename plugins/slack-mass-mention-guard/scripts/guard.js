@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // PreToolUse guard: keep Slack mass mentions in drafts.
-// Usage (from hooks.json): node guard.cjs
+// Usage (from hooks.json): node guard.js
 const { readFileSync } = require("node:fs");
 const massMention = /(?:@|<!)(channel|here|everyone)\b/i;
 
